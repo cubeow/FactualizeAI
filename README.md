@@ -1,5 +1,6 @@
 ## Watch the demo!
-https://www.youtube.com/watch?v=z95sfFuLDJg&feature=youtu.be
+
+https://github.com/user-attachments/assets/8cfde135-16df-4a95-bf57-67d62ed8af42
 
 # Factualize AI - 2024 Congressional App Challenge Winner (District 3, CT)
 
